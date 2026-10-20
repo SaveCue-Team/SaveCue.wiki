@@ -20,7 +20,7 @@ SaveCue là ứng dụng Android giúp người dùng lưu, quản lý, tìm ki�
 13. [Project Plan](Project-Plan)
 
 ## Repository
-https://github.com/maianh183/SaveCue
+https://github.com/SaveCue-Team/SaveCue
 
 ## Research Evidence
 Khảo sát và góp ý cho ứng dụng SaveCue — 47 phản hồi. Xem các trang nghiên cứu để biết kết quả và giới hạn bằng chứng.
