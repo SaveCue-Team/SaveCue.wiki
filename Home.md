@@ -3,7 +3,7 @@
 ## Giới thiệu
 SaveCue là ứng dụng Android giúp người dùng lưu, quản lý, tìm kiếm và xem lại nội dung từ nhiều nền tảng như Facebook, YouTube, TikTok và trình duyệt.
 
-## Assignment 1 — Documentation
+## Documentation
 
 1. [Project Direction](Project-Direction)
 2. [Mobile Product Rationale](Mobile-Product-Rationale)
