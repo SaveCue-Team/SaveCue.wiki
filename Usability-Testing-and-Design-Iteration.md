@@ -71,8 +71,8 @@
 | | Nội dung |
 | --- | --- |
 | Vấn đề | Cả 3 người không tự đổi được trạng thái ở T3 vì chức năng nằm sau nút "…" và nút xem chi tiết không dễ thấy |
-| Trước | ![Trước](https://lh3.googleusercontent.com/d/1tWJm6bO-yPWxdfgjFmyVqOfJ7D3wGswc) *Đổi trạng thái phải bấm "…" → chọn trạng thái* 
-| Sau | ![Sau](https://drive.google.com/file/d/12OyyQzbKEoIkSvh0rpalisPq9i-XObiu/view?usp=sharing) *Nút xem chi tiết rõ hơn; thêm nút chuyển trạng thái nhanh ngay trên thẻ ở màn hình danh sách* 
+| [Trước](https://lh3.googleusercontent.com/d/1tWJm6bO-yPWxdfgjFmyVqOfJ7D3wGswc) | ![Trước](https://lh3.googleusercontent.com/d/1tWJm6bO-yPWxdfgjFmyVqOfJ7D3wGswc) *Đổi trạng thái phải bấm "…" → chọn trạng thái* |
+| [Sau](https://lh3.googleusercontent.com/d/12OyyQzbKEoIkSvh0rpalisPq9i-XObiu) | ![Sau](https://lh3.googleusercontent.com/d/12OyyQzbKEoIkSvh0rpalisPq9i-XObiu) *Nút xem chi tiết rõ hơn; thêm nút chuyển trạng thái nhanh ngay trên thẻ ở màn hình danh sách* |
 | Lý do | Đưa thao tác hay dùng nhất ra ngoài, giảm số bước, theo nguyên tắc "Recognition rather than recall" và "Flexibility and efficiency of use". Đúng với đề xuất của P1 và P2 |
 
 ## 6. Kết luận
